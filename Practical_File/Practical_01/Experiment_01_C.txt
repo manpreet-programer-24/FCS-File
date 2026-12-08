@@ -1,0 +1,12 @@
+Experiment : 1 (c)
+Automating the execution using Makefile
+
+Procedure:
+1. Create modular C source and header files:
+   - `Experiment_01_main.c` (`main.c`): Entry point calling `add()`, `sub()`, and `mul()`.
+   - `Experiment_01_add.c` (`add.c`): Implements addition function.
+   - `Experiment_01_sub.c` (`sub.c`): Implements subtraction function.
+   - `Experiment_01_mul.c` (`mul.c`): Implements multiplication function.
+   - `Experiment_01_calc.h` (`calc.h`): Header file containing function prototypes.
+2. Create `Experiment_01_Makefile` (`makefile`) defining build rules for `test.exe` and object files (`main.o`, `add.o`, `sub.o`, `mul.o`), plus a `clean` target to remove compiled artifacts (`rm *.o *.exe`).
+3. Run `make` in the terminal to automate compilation and linking.

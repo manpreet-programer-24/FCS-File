@@ -1,0 +1,19 @@
+# Experiment 01 (c): Makefile for automating multi-file C build
+
+test.exe: main.o add.o sub.o mul.o
+	gcc -o test.exe main.o add.o sub.o mul.o
+
+main.o: Experiment_01_main.c Experiment_01_calc.h
+	gcc -c Experiment_01_main.c -o main.o
+
+add.o: Experiment_01_add.c Experiment_01_calc.h
+	gcc -c Experiment_01_add.c -o add.o
+
+sub.o: Experiment_01_sub.c Experiment_01_calc.h
+	gcc -c Experiment_01_sub.c -o sub.o
+
+mul.o: Experiment_01_mul.c Experiment_01_calc.h
+	gcc -c Experiment_01_mul.c -o mul.o
+
+clean:
+	rm -f *.o *.exe

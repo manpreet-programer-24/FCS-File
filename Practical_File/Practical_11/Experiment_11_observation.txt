@@ -1,0 +1,20 @@
+Experiment : 11 - Observation Table & Result
+
+Observation Table:
++--------+--------------------+--------------------+------------------------------------------------------+
+| S. No. | Operation          | Command            | Result                                               |
++--------+--------------------+--------------------+------------------------------------------------------+
+| 1      | Current directory  | pwd                | Displays the current working directory.              |
+| 2      | List files         | ls                 | Lists all files and directories in current location. |
+| 3      | Create directory   | mkdir cloudlab     | Creates a new directory named cloudlab.              |
+| 4      | Change directory   | cd cloudlab        | Changes the current working directory to cloudlab.   |
+| 5      | Create file        | echo               | Displays text or creates a file with text.           |
+| 6      | Display file       | cat test.txt       | Displays the contents of test.txt.                  |
+| 7      | Current user       | whoami             | Displays the name of the current logged-in user.     |
+| 8      | Memory             | free -h            | Displays total, used and available memory.           |
+| 9      | Disk space         | df -h              | Displays filesystem disk space usage.                |
+| 10     | Linux information  | uname -a           | Displays Linux system and kernel information.        |
++--------+--------------------+--------------------+------------------------------------------------------+
+
+Result:
+A cloud-based Ubuntu Linux virtual machine was successfully created and configured. Basic Linux operations such as creating directories, creating and displaying files, checking memory, checking disk space, and viewing system information were successfully performed.

@@ -1,0 +1,13 @@
+Experiment : 10 - Observations & Result
+
+Observation (Part A - IaaS):
+A virtual machine (`cloud-lab`) was successfully created and accessed through the cloud via SSH. Basic Linux commands (`pwd`, `ls`, `mkdir`, `cd`, `echo`, `cat`) were successfully executed. This demonstrates IaaS.
+
+Observation (Part B - PaaS):
+The application can be developed and deployed using the cloud platform (Google App Engine) without managing the underlying server infrastructure. This demonstrates PaaS.
+
+Observation (Part C - SaaS):
+Documents were created, edited, saved, and shared directly in the browser using Google Docs without managing any server or operating system. This demonstrates SaaS.
+
+Result:
+The IaaS, PaaS, and SaaS cloud service models were studied successfully. IaaS was practically demonstrated by creating a cloud-based virtual machine, while PaaS and SaaS were understood through cloud application platforms and online software services.

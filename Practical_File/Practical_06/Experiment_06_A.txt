@@ -1,0 +1,33 @@
+Experiment : 6
+Implement Linux memory management commands: Overview, free, vmstat, Memory Allocation System Calls (malloc, sbrk). Analyse how memory is allocated and utilized by running processes.
+
+Objective:
+To provide students with an in-depth understanding of Linux virtual memory management architecture, system-wide memory telemetry commands (free, vmstat), user-space memory management (malloc), and low-level kernel system calls (brk, sbrk, mmap). Students will learn how Linux allocates, tracks, and isolates virtual address spaces across executing processes.
+
+Learning Outcomes:
+By the end of this lab, students will be able to:
+- Interpret system-wide memory metrics (total, available, used, buffers, page cache, swap) using free and vmstat.
+- Differentiate between Virtual Memory Size (VIRT), Resident Set Size (RSS), and Shared Memory (SHR) in process execution environments.
+- Explain how malloc() uses brk()/sbrk() for small heap allocations and mmap() for large anonymous memory mappings.
+- Inspect process address space maps using /proc/[pid]/maps and pmap.
+
+Procedure:
+1. Virtual Memory Architecture Concepts:
+   - Pages and Page Tables: Virtual memory is divided into fixed-size chunks (typically 4 KB). MMU translates virtual addresses to physical RAM frames.
+   - Lazy Allocation (Demand Paging): OS grants virtual memory addresses first; physical pages are allocated only upon read/write access (triggering a minor page fault).
+   - Page Cache & Buffers: Unused physical RAM caches disk blocks to accelerate I/O and is reclaimed immediately when applications need it.
+
+2. free Command:
+   Displays total, used, free, shared, buff/cache, and available memory (-h human-readable, -m MB, -s interval, -t total line).
+
+3. vmstat Command:
+   Reports virtual memory statistics, runnable/blocked processes (r, b), swap (swpd, si, so), I/O (bi, bo), system interrupts/context switches (in, cs), and CPU breakdown (us, sy, id, wa).
+
+4. Memory Allocation: malloc vs System Calls (brk, sbrk, mmap):
+   - brk() / sbrk(): Adjusts program break (heap end) for small allocations (< 128 KB).
+   - mmap(): Maps anonymous memory pages directly into address space for large allocations (>= 128 KB), immediately returned via munmap() on free().
+
+5. C Programs Implemented:
+   - `Experiment_06_sbrk_demo.c` (`sbrk_demo.c`): Traces heap expansion and contraction via `sbrk()`.
+   - `Experiment_06_malloc_threshold.c`: Demonstrates `malloc()` threshold behavior (< 128 KB heap vs >= 128 KB mmap).
+   - `Experiment_06_demand_paging.c`: Demonstrates lazy allocation (VIRT vs RSS) using `malloc()` and `memset()`.

@@ -1,0 +1,39 @@
+Experiment : 10
+Aim:
+To understand the basic concepts of cloud computing service models - IaaS, PaaS, and SaaS - and perform a simple cloud-based practical activity.
+
+Theory:
+1. IaaS - Infrastructure as a Service:
+   Provides basic computing infrastructure such as virtual machines, storage, networks, and operating systems through the Internet.
+   Example: Google Compute Engine, Amazon EC2.
+   Simple meaning: Rent a computer/server from the cloud.
+
+2. PaaS - Platform as a Service:
+   Provides a ready-to-use platform for developing and deploying applications. The cloud provider manages servers, OS, and infrastructure.
+   Example: Google App Engine, Microsoft Azure App Service.
+   Simple meaning: Develop and run your application without managing the server.
+
+3. SaaS - Software as a Service:
+   Provides complete software applications through the Internet. Users directly use the software without installing or managing underlying infrastructure.
+   Example: Gmail, Google Docs, Microsoft 365.
+   Simple meaning: Use software online.
+
+Difference Between IaaS, PaaS and SaaS:
+- IaaS: Provides infrastructure (Example: Google Compute Engine)
+- PaaS: Provides a platform to develop applications (Example: Google App Engine)
+- SaaS: Provides ready-to-use software (Example: Google Docs)
+
+Quick Implementation Steps:
+Part A - IaaS:
+1. Open Google Cloud Console.
+2. Go to Compute Engine -> VM Instances -> Create Instance.
+3. Enter VM Name: `cloud-lab`, OS: Ubuntu Linux, small/basic machine configuration -> Click Create.
+4. Click SSH to open Linux terminal in browser.
+5. Execute basic Linux commands (`pwd`, `ls`, `mkdir cloudlab`, `cd cloudlab`, `echo "Hello Cloud" > test.txt`, `cat test.txt`).
+
+Part B - PaaS:
+1. Open Google App Engine.
+2. Deploy applications without managing physical servers or OS infrastructure.
+
+Part C - SaaS:
+1. Open Google Docs -> Create new document -> Type a few lines -> Save and share.

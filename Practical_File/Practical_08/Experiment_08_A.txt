@@ -1,0 +1,26 @@
+Experiment : 8
+To learn and execute basic Linux command-line operations for file management, directory navigation, file viewing, and obtaining command help through the terminal.
+
+Objective:
+To introduce students to the Linux Command-Line Interface (CLI), establishing foundational skills for navigating the filesystem hierarchy, performing file and directory management, inspecting textual data, and utilizing built-in documentation to independently discover command parameters.
+
+Learning Outcomes:
+By the end of this lab, students will be able to:
+- Navigate the Linux directory tree using absolute and relative pathnames with pwd, cd, and ls.
+- Perform standard file and directory management tasks, including creation (touch, mkdir), copying (cp), moving/renaming (mv), and removal (rm, rmdir).
+- Inspect and analyze text file contents using whole-file output (cat), paginated viewing (less), and head/tail viewing (head, tail).
+- Retrieve command documentation and syntax assistance directly from the terminal using man, whatis, info, and --help flags.
+
+Procedure:
+1. Environment Navigation & Inspection:
+   Use `pwd`, `ls`, `ls -l`, `ls -la`, and `cd /tmp` -> `cd ~` to explore the filesystem.
+2. Directory & File Creation:
+   Create nested folders (`mkdir -p ~/cli_lab/notes ~/cli_lab/data`), create empty files (`touch`), and verify recursively (`ls -R`).
+3. File Copying, Moving, and Renaming:
+   Populate files using `echo`, create backups (`cp`), move across folders (`mv`), and rename files (`mv`).
+4. Viewing File Contents:
+   Inspect contents with `cat`, `cat -n`, `less /etc/services`, `head -n 5 /etc/passwd`, and `tail -n 5 /etc/passwd`.
+5. Obtaining Command Assistance & Documentation:
+   Query documentation via `whatis`, `--help`, `man`, and `man -k`.
+6. Directory & File Removal:
+   Safely delete test files with `rm -i`, empty folders with `rmdir`, and remaining directories with `rm -r -i`.

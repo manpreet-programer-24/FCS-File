@@ -1,0 +1,41 @@
+Experiment : 4
+Execute the basic and user status commands like: su, sudo, man, help, history, who, whoami, id, uname, uptime, free, tty, cal, date, hostname, reboot, clear and their options
+
+Objective:
+To introduce students to Linux system administration, user session management, privilege escalation, system health monitoring, and terminal control commands, developing fundamental skills for auditing user activity and inspecting system resources.
+
+Learning Outcome:
+By the end of this lab, students will be able to:
+- Verify active user contexts, effective user IDs, group memberships, and terminal sessions using whoami, id, who, and tty.
+- Elevate and switch user privileges securely using su and sudo.
+- Monitor system status, kernel specifications, resource utilization, uptime, and system clock details using uname, uptime, free, hostname, date, and cal.
+- Retrieve built-in documentation and command execution history using man, help, and history.
+- Manage terminal displays and execute controlled system restarts using clear and reboot.
+
+Procedure:
+i) User Identity & Session Management
+- whoami: Displays the effective username of the current user session.
+- id [OPTIONS] [USERNAME]: Prints user and group information (-u UID, -g primary GID, -G all supplementary GIDs, -n names instead of numeric IDs).
+- who [OPTIONS]: Shows who is logged on (-H column headers, -b last boot time, -a all session info).
+- tty [OPTIONS]: Prints file name of terminal connected to standard input (-s silent mode).
+
+ii) Privilege Escalation Commands
+- su [OPTIONS] [USER]: Switches current shell session to another user (- or -l login shell, -c single command).
+- sudo [OPTIONS] COMMAND: Executes a command with superuser privileges (-u user, -i root login shell, -l list privileges, -v validate cache, -k reset timestamp).
+
+iii) System Telemetry & Environment Commands
+- uname [OPTIONS]: Prints system/kernel info (-a all, -s kernel name, -r release, -m architecture).
+- uptime [OPTIONS]: Displays how long system has been running and load averages (-p pretty format, -s running since).
+- free [OPTIONS]: Displays free and used RAM and swap (-h human-readable, -m megabytes, -g gigabytes, -s interval).
+- hostname [OPTIONS]: Displays system's network name (-i bound IP, -I all IPs, -f FQDN).
+- date [OPTIONS] [+FORMAT]: Displays/sets system date and time (-u UTC, +"%Y-%m-%d %H:%M:%S", -s set time).
+- cal [OPTIONS] [[MONTH] YEAR]: Displays terminal calendar (-3 prev/curr/next month, -y full year, -j Julian dates).
+
+iv) Help & Navigation Aids
+- man [SECTION] COMMAND: Reference manuals (-k keyword search, -f single-line summary).
+- help [OPTIONS] [BUILTIN_COMMAND]: Info about Bash built-ins (-d short description, -m pseudo-manpage).
+- history [OPTIONS] [N]: Shell command history list (N last lines, -c clear history, -d offset delete entry).
+
+v) Terminal Control & Power Management
+- clear [-x]: Clears terminal screen (-x preserves scrollback).
+- reboot [OPTIONS]: Restarts system (-f force immediate reboot, -p poweroff).

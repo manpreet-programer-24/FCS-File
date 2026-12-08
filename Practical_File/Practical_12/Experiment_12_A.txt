@@ -1,0 +1,25 @@
+Experiment : 12
+Aim:
+To understand the concept of virtualization by creating and using a virtual machine in a virtualization environment.
+
+Requirements:
+- Computer/Laptop
+- Virtualization software: Oracle VirtualBox
+- Ubuntu Linux ISO file
+- Minimum 4 GB RAM recommended
+- Internet connection
+
+Theory:
+Virtualization is a technology that allows a physical computer to create and run multiple virtual computers, called Virtual Machines (VMs). A Virtual Machine behaves like a real computer and can have its own Operating System, CPU allocation, RAM, Storage, and Network connection.
+Architecture: Physical Computer -> VirtualBox -> Virtual Machine -> Ubuntu Linux.
+
+Procedure:
+Part A - Creating the Virtual Machine:
+Step 1: Download and install Oracle VirtualBox, then open it.
+Step 2: Click New -> VM Name: `Ubuntu-Lab`, OS: Linux, Version: Ubuntu (64-bit) -> Click Next.
+Step 3: Allocate Memory: Assign approximately 2048 MB (2 GB) RAM -> Click Next.
+Step 4: Create Virtual Hard Disk: Create a virtual hard disk now -> VDI (VirtualBox Disk Image) -> Dynamically allocated -> Set size to 20 GB -> Click Create.
+Step 5: Install Ubuntu: Select `Ubuntu-Lab` -> Click Start -> Select downloaded Ubuntu ISO -> Follow installation instructions -> Set username and password -> Complete installation.
+
+Part B - Using the Virtual Machine:
+Start `Ubuntu-Lab`, open Terminal in Ubuntu, and run basic commands (`pwd`, `ls`, `mkdir lab`, `cd lab`, `echo "Virtualization Lab" > test.txt`, `cat test.txt`, `uname -a`, `free -h`).

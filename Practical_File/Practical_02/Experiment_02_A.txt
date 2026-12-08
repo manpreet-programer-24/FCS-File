@@ -1,0 +1,72 @@
+Experiment : 2
+Basic Commands of Linux OS: Navigation (ls, cd), File manipulation (cp, mv, rm), and Viewing (cat, less), whereis, whatis and their options
+
+Objective:
+To build fundamental command-line interface (CLI) fluency in a Linux environment, enabling students to navigate the filesystem hierarchy, perform file management operations safely, inspect textual data, and retrieve command locations and manual documentation.
+
+Learning Outcomes:
+By the end of this module/lab, students will be able to:
+- Navigate the Linux directory tree using absolute and relative paths with cd and ls.
+- Execute file management tasks (copying, moving, renaming, and removing) using cp, mv, and rm.
+- Inspect text files efficiently using whole-file output (cat) and paginated viewing (less).
+- Locate system binaries, source code, and documentation using whereis and whatis.
+- Utilize standard command options (-l, -a, -r, -i, -f) to control command execution and prevent accidental data loss.
+
+Hands-On Lab Procedure:
+1. Directory Creation & Navigation Setup: Environment Readiness
+   Open a bash terminal and construct a temporary workspace inside your home directory (`mkdir -p ~/linux_lab/docs`, `cd ~/linux_lab`).
+2. File Creation & Manipulation: Content Generation
+   Generate sample text files (`sample.txt`), copy them across directories (`cp -v`), and rename files (`mv -v`).
+3. Viewing File Contents: File Inspection
+   Examine file contents using immediate print (`cat -n primary.txt`) and paginated view modes (`less /etc/passwd`).
+4. Binary & Documentation Inquiry: System Querying
+   Discover executable paths (`whereis ls`) and single-line command summaries (`whatis cat`, `whatis less`).
+5. Safe Directory Cleanup: Environment Cleanup
+   Prompt for interactive confirmation before removing created test files (`rm -r -i ~/linux_lab`).
+
+Detailed Command & Options Reference:
+1. Navigation Commands
+   - ls [OPTIONS] [DIRECTORY]: Lists files and directories.
+     * -l: Long listing format (permissions, owner, group, size, date).
+     * -a: Shows all files including hidden files (starting with .).
+     * -h: Human-readable file sizes when used with -l.
+     * -R: Lists subdirectories recursively.
+     * -t: Sorts entries by modification time (newest first).
+   - cd [DIRECTORY_PATH]: Changes current working directory.
+     * cd ~ or cd: Home directory.
+     * cd ..: Parent directory.
+     * cd -: Previous working directory.
+     * cd /: Root directory.
+
+2. File Manipulation Commands
+   - cp [OPTIONS] SOURCE DESTINATION: Copies files or directories.
+     * -r / -R: Recursive copy for folders.
+     * -i: Interactive mode (prompts before overwrite).
+     * -v: Verbose mode.
+     * -u: Copies only when source is newer than destination.
+   - mv [OPTIONS] SOURCE DESTINATION: Moves or renames files/directories.
+     * -i: Prompts before overwriting.
+     * -f: Force overwrite without prompting.
+     * -v: Verbose mode.
+     * -n: Do not overwrite existing files.
+   - rm [OPTIONS] FILE...: Deletes files or directories.
+     * -r / -R: Removes directories and contents recursively.
+     * -f: Force mode.
+     * -i: Interactive confirmation before removal.
+     * -d: Removes empty directories.
+
+3. Viewing Commands
+   - cat [OPTIONS] FILE...: Prints full file content to standard output.
+     * -n: Numbers all output lines.
+     * -b: Numbers non-empty lines only.
+     * -E: Displays $ at the end of each line.
+     * -s: Suppresses repeated empty lines.
+   - less [OPTIONS] FILE: Interactive paginated file viewer.
+     * -N: Shows line numbers.
+     * /pattern: Searches forward (n for next, N for previous).
+     * G / g: Jumps to end / beginning of file.
+     * q: Exits viewer.
+
+4. Information & Help Commands
+   - whereis [OPTIONS] COMMAND_NAME: Locates binary (-b), manual page (-m), and source (-s) files.
+   - whatis [OPTIONS] COMMAND_NAME: Displays single-line description from man page index (-w wildcard, -r regex).

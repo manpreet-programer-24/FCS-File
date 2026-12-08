@@ -1,0 +1,15 @@
+Experiment : 13 - Observation Table & Result
+
+Observation Table:
++--------+---------+---------------------+----------------------------------------------------------------------------------+
+| S. No. | Command | Parameter Monitored | Observation                                                                      |
++--------+---------+---------------------+----------------------------------------------------------------------------------+
+| 1      | top     | CPU & Processes     | CPU utilization: 15%, running processes: 266, CPU speed: 0.83 GHz.               |
+| 2      | htop    | CPU, Memory & Proc. | CPU utilization: ~26%, memory usage: 6.7 GB / 7.8 GB (86%), processes: 266.      |
+| 3      | vmstat  | CPU & Memory        | CPU utilization varies with activity (~6-26%). Memory in use: 6.7 GB; avail: 1.1 GB. |
+| 4      | iostat  | Disk Activity       | Disk active time: 4%, read: 0 KB/s, write: 85.3 KB/s, avg resp: 9.7 ms (NVMe SSD). |
+| 5      | free -h | Memory & Swap       | Total RAM: 8 GB, used: 6.7 GB, available: 1.1 GB, committed: 9.2 / 15.3 GB.      |
++--------+---------+---------------------+----------------------------------------------------------------------------------+
+
+Result:
+The performance of the Linux computer system was successfully analyzed by monitoring CPU utilization, memory usage, disk activity, and running processes using the top, htop, vmstat, iostat, and free commands.

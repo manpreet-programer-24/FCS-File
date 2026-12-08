@@ -1,0 +1,33 @@
+Experiment : 9
+To create and manage a GitHub repository and synchronize local and remote repositories using basic Git commands.
+
+Objective:
+To equip students with core competencies in remote version control management using Git and GitHub. This module establishes practical fluency in linking local repositories to remote cloud hosts, publishing code snapshots, cloning existing repositories, and synchronizing changes across distributed development environments.
+
+Learning Outcomes:
+By the end of this lab, students will be able to:
+- Create and configure a remote repository on GitHub using the web interface.
+- Link a local Git repository to a remote tracking server using git remote add.
+- Publish local commits to a remote branch using git push and set upstream tracking with -u.
+- Clone a remote repository to create a local working copy using git clone.
+- Synchronize local branches with remote updates using git fetch and git pull.
+- Inspect and manage remote connections using git remote -v.
+
+Prerequisites & Authentication Note:
+1. Installed Git on your local machine.
+2. A GitHub Account (github.com).
+3. Authentication Setup: SSH Key or Personal Access Token (PAT) for HTTPS authentication.
+
+Procedure:
+1. Creating a Remote Repository on GitHub:
+   Log in -> '+' -> New repository -> Name: `github-sync-demo` -> Public/Private -> Leave README, .gitignore, license unchecked -> Create repository -> Copy URL.
+2. Creating and Linking Local Repository:
+   Initialize `~/github-sync-demo`, commit `README.md` and `index.js`, set branch `main`, add `origin` remote, and verify with `git remote -v`.
+3. Pushing Local Commits to GitHub:
+   Push local `main` branch using `git push -u origin main`.
+4. Cloning the Remote Repository:
+   Clone into `~/cloned_project` using `git clone` and verify commit history (`git log --oneline`).
+5. Making Changes in Cloned Copy and Pushing:
+   Edit `README.md` in cloned folder, commit, and `git push`.
+6. Pulling Remote Updates to Primary Workspace:
+   Return to `~/github-sync-demo`, run `git pull origin main`, inspect `README.md`, and check `git log --oneline`.
